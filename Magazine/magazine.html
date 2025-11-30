@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starry Pages</title>
+    <style>
+        :root {
+            --yellow: #feeb54; --blue: #2a3e83; --dark: #151e2f; --light: #dad69f;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Georgia, serif; color: white; line-height: 1.6;
+            background: linear-gradient(rgba(21,30,47,0.9), rgba(21,30,47,0.9)),
+            url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/2560px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg') center/cover fixed;
+        }
+        header { background: rgba(21,30,47,0.95); padding: 1rem; text-align: center; }
+        h1 { font-size: 2.5rem; color: var(--yellow); margin-bottom: 0.5rem; }
+        nav ul { display: flex; justify-content: center; gap: 1rem; list-style: none; flex-wrap: wrap; }
+        nav a { color: white; padding: 0.5rem 1rem; background: rgba(254,235,84,0.2); border-radius: 20px; text-decoration: none; }
+        nav a:hover { background: var(--yellow); color: var(--dark); }
+        .container { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+        .grid { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+        .sidebar, .card { background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 15px; backdrop-filter: blur(10px); }
+        .card { margin-bottom: 1.5rem; }
+        .card h2 { color: var(--yellow); border-bottom: 2px solid var(--yellow); padding-bottom: 0.5rem; margin-bottom: 1rem; }
+        .article { margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.2); }
+        .article:last-child { border-bottom: none; }
+        .article h3 { color: var(--yellow); margin-bottom: 0.5rem; }
+        .meta { font-size: 0.85rem; opacity: 0.8; margin-bottom: 0.5rem; }
+        .subscribe { text-align: center; background: rgba(255,255,255,0.15); padding: 2rem; border-radius: 15px; }
+        .subscribe form { display: flex; gap: 1rem; max-width: 400px; margin: 1rem auto; flex-wrap: wrap; }
+        .subscribe input { flex: 1; padding: 0.8rem; border-radius: 8px; border: none; min-width: 200px; }
+        .subscribe button { background: var(--blue); color: white; padding: 0.8rem 1.5rem; border: none; border-radius: 8px; cursor: pointer; }
+        footer { text-align: center; padding: 2rem; background: rgba(21,30,47,0.95); margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Starry Pages</h1>
+        <nav>
+            <ul><li><a href="#science">Science</a></li><li><a href="#nature">Nature</a></li><li><a href="#tech">Tech</a></li><li><a href="#art">Art</a></li></ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <aside class="sidebar">
+                <h3>Quick Links</h3>
+                <a href="#science">Science</a><a href="#nature">Nature</a><a href="#tech">Technology</a><a href="#art">Art</a>
+            </aside>
+
+            <main>
+                <div class="card">
+                    <h2 id="science">Science</h2>
+                    <div class="article">
+                        <h3>Time Magazine</h3>
+                        <div class="meta">Wikipedia</div>
+                        <p>Time is an American news magazine founded in 1923, known for "Person of the Year" and its red-bordered covers. It transitioned to biweekly publication in 2020. <a href="https://en.wikipedia.org/wiki/Time_(magazine)" target="_blank">Wikipedia</a></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 id="nature">Nature</h2>
+                    <div class="article">
+                        <h3>National Geographic</h3>
+                        <div class="meta">Wikipedia</div>
+                        <p>Founded in 1888, National Geographic became famous for photography starting in 1905. It reaches 40 million readers monthly with exploration content. <a href="https://en.wikipedia.org/wiki/National_Geographic" target="_blank">Wikipedia</a></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 id="tech">Technology</h2>
+                    <div class="article">
+                        <h3>Time 100 List</h3>
+                        <div class="meta">Wikipedia</div>
+                        <p>Time's annual list of 100 most influential people covers leaders, innovators, and artists who shaped the year. <a href="https://en.wikipedia.org/wiki/Time_100" target="_blank">Wikipedia</a></p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2 id="art">Art</h2>
+                    <div class="article">
+                        <h3>The Starry Night</h3>
+                        <div class="meta">Wikipedia</div>
+                        <p>Van Gogh's 1889 masterpiece depicts a swirling night sky over Saint-Rémy, now at MoMA in NYC. <a href="https://en.wikipedia.org/wiki/The_Starry_Night" target="_blank">Wikipedia</a></p>
+                    </div>
+                </div>
+
+                <div class="subscribe">
+                    <h2>Subscribe Now</h2>
+                    <form id="subform">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <p>Starry Pages | Content from <a href="https://en.wikipedia.org/wiki/Time_(magazine)">Time</a> & <a href="https://en.wikipedia.org/wiki/National_Geographic">Nat Geo</a> Wikipedia [web:74][web:52]</p>
+        <p>Background: <a href="https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg">Starry Night</a> (Public Domain) [web:82]</p>
+    </footer>
+
+    <script>
+        document.getElementById('subform').onsubmit = e => {
+            e.preventDefault(); alert('Subscribed! ' + e.target.querySelector('input').value);
+            e.target.reset();
+        };
+        document.querySelectorAll('a[href^="#"]').forEach(a => a.onclick = e => {
+            e.preventDefault(); document.querySelector(a.href).scrollIntoView({behavior:'smooth'});
+        });
+    </script>
+</body>
+</html>
